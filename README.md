@@ -26,6 +26,12 @@ flowchart LR
 - Temperature and relative humidity
 - VOC and NOx indices
 
+## Project confidentiality
+
+> **Confidential project details:** Certain component identities, implementation details and design information are intentionally withheld from this public portfolio in accordance with project confidentiality and sponsor-release restrictions. The public documentation focuses on the engineering architecture, integration and demonstrated functionality without disclosing restricted information.
+
+This is a deliberate disclosure boundary, not an omission in the project work.
+
 ## Hardware
 
 - Custom PCB designed in KiCad

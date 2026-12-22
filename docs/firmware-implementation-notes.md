@@ -1,4 +1,9 @@
 # Firmware implementation notes
+# Firmware implementation notes
+
+> **CONFIDENTIAL PROJECT INFORMATION**  
+> Specific component identities and selected implementation details are intentionally withheld from this public portfolio under project confidentiality and sponsor-release restrictions. This is a deliberate disclosure boundary; the repository documents the engineering workflow and system behavior without publishing restricted information.
+
 
 ## Source material reviewed
 

@@ -59,9 +59,13 @@ AirSense-IoT/
 └── README.md
 ```
 
+## Experimental results
+
+The project paper's reported measurements and a short interpretation are documented in [Experimental results](docs/experimental-results.md). The implementation notes explain the firmware source review and public-release security requirements in [Firmware implementation notes](docs/firmware-implementation-notes.md).
+
 ## Project status
 
-This repository currently provides the public project overview and documentation structure. Firmware, PCB manufacturing files, photographs, and test results should be added only after checking ownership and confidentiality permissions.
+The public repository contains the project overview, architecture, hardware and firmware documentation, and reported experimental results. Raw firmware source and detailed board files are not published yet because the supplied sketch contains hard-coded network credentials and project-specific component identifiers that require security cleanup and release approval.
 
 ## Contributions and usage
 

@@ -65,6 +65,10 @@ AirSense-IoT/
 └── README.md
 ```
 
+## Visual engineering showcase
+
+Explore the [visual engineering showcase](docs/visual-showcase.md), including the system overview, PCB design evidence, prototype documentation, mobile interface and experimental evaluation.
+
 ## Experimental results
 
 The project paper's reported measurements and a short interpretation are documented in [Experimental results](docs/experimental-results.md). The implementation notes explain the firmware source review and public-release security requirements in [Firmware implementation notes](docs/firmware-implementation-notes.md).

@@ -1,4 +1,9 @@
 # Firmware
+# Firmware
+
+> **CONFIDENTIAL IMPLEMENTATION DETAILS**  
+> Certain component identifiers, driver-specific details and implementation information are intentionally withheld from this public repository in accordance with project confidentiality and sponsor-release restrictions. The public notes describe the firmware architecture and responsibilities without disclosing restricted information.
+
 
 The device firmware is developed in Embedded C using an ESP-IDF-based workflow.
 

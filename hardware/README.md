@@ -1,4 +1,9 @@
 # Hardware documentation
+# Hardware documentation
+
+> **CONFIDENTIAL DESIGN INFORMATION**  
+> Certain component identities and detailed design information are intentionally withheld in this public repository in accordance with project confidentiality and sponsor-release restrictions. The documentation below describes the board architecture and engineering decisions without exposing restricted identifiers.
+
 
 The project uses a custom PCB designed in KiCad.
 
